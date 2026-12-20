@@ -1,7 +1,40 @@
 {
   "items": [
-    { "id": "home", "label": "Home", "href": "/" },
-    { "id": "appointments", "label": "Appointments", "href": "/appointments" },
-    { "id": "contact", "label": "Contact", "href": "/contact" }
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "doctors",
+      "label": "Our Doctors",
+      "href": "/doctors"
+    },
+    {
+      "id": "biological",
+      "label": "Biological Dentistry",
+      "href": "/biological-dentistry"
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "id": "office",
+      "label": "Our Office",
+      "href": "/office"
+    },
+    {
+      "id": "contact",
+      "label": "Contact & Forms",
+      "href": "/contact"
+    },
+    {
+      "id": "appointments",
+      "label": "Appointments",
+      "href": "/appointments",
+      "highlight": true
+    }
   ]
 }

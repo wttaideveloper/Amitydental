@@ -2,35 +2,35 @@
   "id": 1,
   "documentId": "forms-1",
   "title": "Patient Forms",
-  "subtitle": "CAN BE DOWNLOADED DIRECTLY FROM OUR SITE",
+  "subtitle": "Can be downloaded directly from our site",
   "notice": "Attention: Please be sure to print your forms and bring them with you to our office",
   "downloads": [
     {
       "id": "adult-en",
       "label": "Adult Form",
       "language": "English",
-      "href": "/files/placeholder-adult-en.pdf",
+      "href": "",
       "variant": "green"
     },
     {
       "id": "child-en",
       "label": "Child Form",
       "language": "English",
-      "href": "/files/placeholder-child-en.pdf",
+      "href": "",
       "variant": "green"
     },
     {
       "id": "adult-es",
       "label": "Formularios por los adultos",
       "language": "Español",
-      "href": "/files/placeholder-adult-es.pdf",
+      "href": "",
       "variant": "blue"
     },
     {
       "id": "child-es",
       "label": "Formularios por los Niños",
       "language": "Español",
-      "href": "/files/placeholder-child-es.pdf",
+      "href": "",
       "variant": "blue"
     }
   ],

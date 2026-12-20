@@ -32,6 +32,30 @@
         "title": "Meet Dr. Chester V. Clark Jr. | Amity Gentle Dental",
         "description": "Meet Dr. Chester V. Clark Jr. — Amity Gentle Dental in Amity, AR."
       }
+    },
+    {
+      "id": 2,
+      "documentId": "team-cox",
+      "name": "Dr. Lewis Cox",
+      "shortName": "Dr. Cox",
+      "role": "Dentist",
+      "pageTitle": "Dr. Lewis Cox",
+      "intro": [
+        "It is a pleasure to join the staff and Dr. Clark at Amity Gentle Dental. My goal is to continue to provide complete biologic dentistry and help the patients with ideas and choices for long-term optimal oral health. I previously practiced in Hot Springs, AR, owning a private practice for over thirty years. I’ve had extensive training and experience in occlusion, oral surgery, TMJ therapy, prosthetics, and implants. I’ve been placing implants for more than twenty-five years. I’m one of the few dentists certified to place Ceraroot (zirconia) implants in Arkansas.",
+        "I look forward to working with each one of you and make a commitment to help each patient achieve optimal oral health in a kind and caring way."
+      ],
+      "organizationsAfter": "I graduated from Loma Linda University in 1983 and am a member of:",
+      "organizations": [
+        "American Dental Association",
+        "Academy of General Dentistry",
+        "Hot Springs Study Club"
+      ],
+      "family": "I have been married to Charlotte Cox for over 45 years. We have three children and two grandchildren. When I’m not doing dentistry, which I love, I enjoy being involved with my church and my family, especially the grandchildren. I also like old cars, shop time, and piddling around the small farm I have.",
+      "imageAlt": "Dr. Lewis Cox",
+      "seo": {
+        "title": "Meet Dr. Lewis Cox | Amity Gentle Dental",
+        "description": "Meet Dr. Lewis Cox, biological dentist at Amity Gentle Dental in Amity, AR."
+      }
     }
   ]
 }

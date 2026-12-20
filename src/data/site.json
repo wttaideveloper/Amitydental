@@ -14,22 +14,26 @@
   },
   "phone": "(870) 342-5265",
   "email": "care@amitygentledental.com",
-  "social": {
-    "facebook": "https://www.facebook.com/",
-    "linkedin": "https://www.linkedin.com/",
-    "google": "https://www.google.com/maps"
-  },
   "hours": [
-    { "day": "Monday – Thursday", "hours": "8:00 AM – 5:00 PM" },
-    { "day": "Friday", "hours": "8:00 AM – 4:00 PM" },
-    { "day": "Saturday – Sunday", "hours": "Closed" }
+    {
+      "day": "Monday – Thursday",
+      "hours": "8:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "8:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Saturday – Sunday",
+      "hours": "Closed"
+    }
   ],
   "credit": {
     "copyrightYear": 2026,
     "designer": "Oakmont Media Group"
   },
   "seo": {
-    "title": "Amity Gentle Dental | Gentle Dental Care",
-    "description": "A Christian Dental Practice. Serving Amity, AR and surrounding communities with Complete, Biocompatible Care. This website is temporarily unavailable while being updated."
+    "title": "Amity Gentle Dental | A Christian Dental Practice",
+    "description": "A Christian dental practice serving Amity, AR and surrounding communities with complete, biocompatible care from Dr. Clark and Dr. Cox."
   }
 }

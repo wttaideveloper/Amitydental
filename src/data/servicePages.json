@@ -1,0 +1,552 @@
+{
+  "title": "Our Complete Services",
+  "intro": "If you are experiencing pain, sleeping issues, or health problems, or desire to improve the look of your smile by replacing missing teeth or straightening your teeth, our doctors can discuss with you any of these dental services you are concerned about.",
+  "data": [
+    {
+      "slug": "diagnostic-services",
+      "title": "Diagnostic Services",
+      "icon": "scan",
+      "summary": "Digital intraoral x-rays and NewTom 3D (CBCT) imaging with less radiation exposure.",
+      "image": "/images/office/imaging-station.jpg",
+      "imageAlt": "Digital imaging station at Amity Gentle Dental",
+      "sections": [
+        {
+          "id": "digital-x-rays",
+          "title": "Digital intraoral x-rays",
+          "paragraphs": [
+            "X-ray sensors today are highly engineered to improve diagnostic capabilities with less radiation exposure. We try to limit your exposure with necessary x-rays only."
+          ],
+          "videos": [
+            "xrays"
+          ]
+        },
+        {
+          "id": "cbct",
+          "title": "NewTom CBCT (3D) x-rays",
+          "paragraphs": [
+            "Our 3D dental imaging allows us to evaluate nasal and oral breathing spaces, TMJ pathology, infections, and impacted teeth. It allows extra-oral cavity detection for those who have sensitive gag reflexes.",
+            "Our cone beam computed tomography (CBCT) machine can also help us quantify airway problems. We have software that measures the size of your airway and can help us identify obstructions."
+          ],
+          "links": [
+            {
+              "label": "Read about airway concerns",
+              "href": "/services/sleep-apnea-services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gum-disease-treatment",
+      "title": "Gum Disease Treatment",
+      "icon": "shield",
+      "summary": "Pocket depth charting, scaling and root planing, microscope evaluation, and ozone.",
+      "image": "/images/office/treatment-room-hygiene.jpg",
+      "imageAlt": "Treatment room with hygiene instruments at Amity Gentle Dental",
+      "sections": [
+        {
+          "id": "pocket-depth-charting",
+          "title": "Pocket depth charting",
+          "paragraphs": [
+            "The basis of diagnosing gum disease involves the color and shape of the gums, recession or pulling away from the teeth (making the teeth look longer), and bleeding when touched or brushed.",
+            "The extent of damage from the disease is determined by measuring the pocket depth. This is done with a probe with millimeter markings that tell us the depth of the gum crevice. When you are a new patient in our practice, your hygienist will record six depths for each tooth to see if you have periodontal disease and if it has progressed."
+          ],
+          "videos": [
+            "gum-screening"
+          ]
+        },
+        {
+          "id": "scaling-and-root-planing",
+          "title": "Scaling and root planing",
+          "paragraphs": [
+            "If the doctor or hygienist finds a hard build-up under the gums, this will need to be removed and the root surfaces smoothed before healing can take place. This is often referred to as “scaling and root planing.” You may need to have local anesthesia placed in order for the hygienist to do the procedure thoroughly."
+          ],
+          "videos": [
+            "scaling"
+          ]
+        },
+        {
+          "id": "microscope-evaluation",
+          "title": "Microscope evaluation of mouth organisms",
+          "paragraphs": [
+            "At Amity Gentle Dental we have the ability to take a smear from your gingival plaque, place it on a microscope slide, and project the organisms on a monitor. This lets us see what pathogens are active in your mouth and thus plan your treatment to help you cure the disease."
+          ]
+        },
+        {
+          "id": "ozone",
+          "title": "Ozone use and benefits",
+          "paragraphs": [
+            "We often use ozone to help destroy the pathogens in your gum crevices when treating periodontal disease. Ozone is known to kill nearly every type of pathogen and can enhance the healing in your gums after the hygienist completes your deep cleaning."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "restoring-teeth",
+      "title": "Restoring Teeth",
+      "icon": "sparkles",
+      "summary": "White bonded fillings, Solea laser-assisted fillings without a shot, mercury-safe replacement, and crowns.",
+      "image": "/images/office/treatment-room-blue.jpg",
+      "imageAlt": "Treatment chair and dental equipment at Amity Gentle Dental",
+      "sections": [
+        {
+          "id": "white-fillings",
+          "title": "White, bonded composite fillings",
+          "paragraphs": [
+            "In 1985 Dr. Clark discontinued the use of mercury-releasing fillings and began an exciting journey to keep up with the development of healthier, prettier, and strong “white” fillings. Our fillings are BPA free and also do not release fluoride."
+          ]
+        },
+        {
+          "id": "solea-fillings",
+          "title": "Solea laser-assisted fillings",
+          "paragraphs": [
+            "Today, most of the fillings placed at Amity Gentle Dental are assisted with the use of the Solea CO2 laser. It allows us to remove the decay and place the fillings without the need for local anesthesia in at least 70% of cases."
+          ],
+          "links": [
+            {
+              "label": "Learn more at convergentdental.com (choose “For Patients”)",
+              "href": "https://www.convergentdental.com"
+            }
+          ],
+          "videos": [
+            "solea"
+          ]
+        },
+        {
+          "id": "mercury-safe-replacement",
+          "title": "Mercury-safe amalgam filling replacement",
+          "paragraphs": [
+            "There are many steps we take to protect you, the patient, and ourselves from exposure to toxic mercury fumes. There’s the four-inch vacuum placed near your mouth during removal that scrubs the air through charcoal filters, a clean-up device on the end of the high-speed suction, and a rubber dam for further isolation. Then we follow up with activated charcoal and lypo-spheric vitamin C for detoxification.",
+            "We’ve had many, many patients tell us of improved immune function and dozens of other positive health-restoring results of having their mercury fillings safely removed."
+          ],
+          "videos": [
+            "mercury-testimonial",
+            "smoking-tooth"
+          ]
+        },
+        {
+          "id": "mercury-free-material",
+          "title": "Replacing fillings with mercury-free material",
+          "paragraphs": [
+            "Dentists have used silver amalgam fillings in restorative procedures since 1825, but today we have safer metal-free alternatives. In fact, many patients choose to undergo amalgam filling removal. Dr. Chester V. Clark and Dr. Lewis Cox provide this service at our biological dental practice in Amity, AR. Because amalgam fillings release harmful mercury vapors, properly removing these types of fillings requires a highly trained doctor and sophisticated approach. We only use techniques and materials that can benefit our patients’ health for years to come. Replacing traditional restorations with tooth-colored composite fillings provides significant benefits."
+          ]
+        },
+        {
+          "id": "about-amalgam",
+          "title": "About amalgam fillings",
+          "paragraphs": [
+            "Amalgam fillings, also known as silver fillings, are made of a mixture of metals including mercury, silver, zinc, and other elements. Mercury is a gas at body temperature. It is constantly seeping out of the surface of the filling, and it escapes at a greater rate when you chew or drink hot drinks. Mercury vapor can present a number of hazards to your health:"
+          ],
+          "bullets": [
+            "Interferes with proper brain function",
+            "Increases the risk of Alzheimer’s disease",
+            "Produces neurotoxic effects on infants during pregnancy",
+            "Impairs kidney function"
+          ]
+        },
+        {
+          "id": "what-to-expect",
+          "title": "What to expect during treatment",
+          "paragraphs": [
+            "When given the choice, most patients would never choose to have metal placed in their bodies. Millions still have metal fillings and are interested in having them removed. To safely and properly remove metal fillings, dental professionals must adhere to strictly outlined criteria. During the removal process, patients can be exposed to mercury vapors if the dentist does not take many important precautionary measures."
+          ]
+        },
+        {
+          "id": "protect-your-health",
+          "title": "Protect your health",
+          "paragraphs": [
+            "Your total body wellness should not be compromised by your dental treatment. Choosing a biological dentist can make all the difference in your quality of life. We can accommodate patients who speak English or Spanish."
+          ],
+          "contact": "To learn more or schedule an appointment with our doctors,"
+        },
+        {
+          "id": "removal-process",
+          "title": "The amalgam removal process",
+          "paragraphs": [
+            "During treatment, our doctors use two vacuum devices. The first is the high-speed suction, which is placed in your mouth with a clean-up device that fits over your tooth. Often a rubber dam is used for even better isolation. The second is a four-inch suction placed beneath your chin to pull the mercury vapor away. An oxygen mask and body drapes are used with patients with multiple health issues.",
+            "Once the new filling is completed, you will be provided with activated charcoal to swish and swallow. This can bind with any mercury molecules in your GI tract that escaped the suction devices. We also recommend that patients take lypo-spheric vitamin C capsules to further aid the detoxification process.",
+            "Depending on how many and how large the fillings are, several can be removed and replaced at each appointment. We usually schedule no more than 90-minute appointments for mercury removal.",
+            "We often hear that if patients had understood that removing their old silver fillings could be such a simple, comfortable experience, they would have done it years ago. Choose a practice that makes your long-term health their top priority. The team at Amity Gentle Dental provides assistance in both English and Spanish."
+          ],
+          "videos": [
+            "smart"
+          ]
+        },
+        {
+          "id": "crowns",
+          "title": "Crowns",
+          "paragraphs": [
+            "Dental crowns are sometimes necessary to save a tooth if large composite fillings are not holding up to chewing pressures. However, we prefer to preserve the dental enamel whenever possible, since preparing a tooth for a crown is traumatic to the pulp and a percentage of them will die and need to be extracted. Most of our crowns today are solid zirconia (white) without the metal substructure. They hold up well and are very esthetic."
+          ],
+          "videos": [
+            "crowns"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oral-surgery",
+      "title": "Oral Surgery",
+      "icon": "heart",
+      "summary": "Gentle Ögram extractions, platelet-rich fibrin (PRF), and restorative ozone.",
+      "image": "/images/office/treatment-room-aviation.jpg",
+      "imageAlt": "Aviation-themed treatment room at Amity Gentle Dental",
+      "intro": "With ozone therapy, platelet-rich fibrin (PRF) therapy, and laser dentistry, we can reduce risks and enhance your results. Our practice has proudly served the community since 1977, and we continue to incorporate emerging techniques to improve your health.",
+      "sections": [
+        {
+          "id": "tooth-extraction",
+          "title": "Tooth extraction",
+          "paragraphs": [
+            "While a tooth extraction is typically the last resort for dentists, there are many reasons why it may be necessary. When a tooth becomes too badly damaged by decay or trauma, an extraction is often the best way to stop the pain.",
+            "At Amity Gentle Dental in Amity, AR, our doctors perform safe and effective tooth extractions using the Ögram System, an advanced, non-invasive method for removing teeth that minimizes trauma to surrounding tissues. Our goal is to protect the health not just of your mouth, but of your entire body."
+          ],
+          "videos": [
+            "extraction"
+          ]
+        },
+        {
+          "id": "when-necessary",
+          "title": "When is tooth extraction necessary?",
+          "paragraphs": [
+            "Drs. Clark and Cox will most often recommend extraction when a tooth is too badly damaged by trauma or decay for repair. Other reasons include:"
+          ],
+          "bullets": [
+            "Infection or risk of infection",
+            "Periodontal disease",
+            "Stubborn baby teeth",
+            "Impacted wisdom teeth",
+            "Hyperdontia, or the growth of extra teeth"
+          ],
+          "after": [
+            "We will always attempt to avoid an extraction when possible."
+          ]
+        },
+        {
+          "id": "ogram-system",
+          "title": "Ögram System for oral surgery",
+          "paragraphs": [
+            "Dental extractions are often necessary in order to protect a patient’s oral health. The doctors at Amity Gentle Dental use a specialized method called the Ögram System to minimize trauma to the surrounding tissue. Developed by a German physician with a doctorate in bioengineering, the technique consists of gently rotating the tooth prior to its removal. This stimulates blood flow into the periodontal ligaments surrounding the root and allows removal with less force and trauma. By using this technique, bone loss can be reduced and the bone ridge better preserved, in order to support a denture or dental implant. We may suggest platelet-rich fibrin (PRF) therapy to improve healing after the extraction."
+          ]
+        },
+        {
+          "id": "prf",
+          "title": "Faster healing naturally: platelet-rich fibrin (PRF)",
+          "paragraphs": [
+            "Platelet-rich fibrin is an advanced treatment which speeds your body’s natural healing after oral surgery. At Amity Gentle Dental in Amity, AR, we may use PRF after tooth extractions and dental implant placement to reduce complications and help our patients recover more quickly. Dr. Chester V. Clark Jr. studied PRF therapy with Richard J. Miron, the author of the premier textbook on this innovative treatment. Since we use only your own tissue to perform PRF, this treatment is safe and effective.",
+            "The process can usually be completed in 10–15 minutes. The resulting fibrin material is rich in your own white blood cells and growth factors. It can be manipulated into membranes for use in implant surgeries or into plugs to fill extraction sites. Dry sockets are virtually eliminated by using PRF therapy."
+          ]
+        },
+        {
+          "id": "what-is-prf",
+          "title": "What is platelet-rich fibrin?",
+          "paragraphs": [
+            "Your blood is made up of small components, including red blood cells, white blood cells, and platelets. The role of platelets is to encourage blood to clot. With platelet-rich fibrin, we use a centrifuge to create a substance with a higher concentration of these cellular fragments. Unlike platelet-rich plasma (PRP), the final product is not a liquid. Instead, it is a thick substance which we can form into plugs or membranes to place over extraction sites and implants. By placing this fibrin over surgical sites, we can encourage the natural healing processes of your body to work more quickly."
+          ]
+        },
+        {
+          "id": "how-prf-works",
+          "title": "How PRF works",
+          "paragraphs": [
+            "The process for creating PRF is simple. Before your procedure, the doctor or a member of our team will draw some blood. Then we will place your blood into a centrifuge for about 10 minutes. Spinning the tissue in the centrifuge will separate the PRF clot from platelet-poor plasma and red blood cells.",
+            "Once we have the PRF clot, we can manipulate it into the proper form based on the type of treatment you received. At the end of your extraction or implant placement procedure, the doctors will place the plug or membrane. As you heal, your body will naturally absorb the PRF."
+          ],
+          "image": {
+            "src": "/images/prf-centrifuge.jpg",
+            "width": 756,
+            "height": 503,
+            "alt": "A gloved hand placing blood sample tubes into a centrifuge",
+            "caption": "By spinning a sample of blood at a high speed, the centrifuge separates out its components into distinct layers, allowing us to concentrate high levels of platelets."
+          }
+        },
+        {
+          "id": "prf-benefits",
+          "title": "The benefits of using platelet-rich fibrin",
+          "paragraphs": [
+            "This innovative therapy offers a range of benefits. Since it uses your own tissue, there is no chance that your body will reject the substance as it may with a foreign graft material. In addition, PRF:"
+          ],
+          "bullets": [
+            "Speeds healing",
+            "Minimizes pain during recovery",
+            "Preserves bone structure",
+            "Enhances bone growth"
+          ],
+          "after": [
+            "Platelet-rich fibrin is loaded with healing factors, making it a natural method for improving the results of your extraction or implant placement surgery."
+          ]
+        },
+        {
+          "id": "prf-considerations",
+          "title": "Special considerations for PRF",
+          "paragraphs": [
+            "While a very powerful tool, PRF therapy is not appropriate for every person. Patients with a poor diet or certain health concerns may not benefit from treatment with platelet-rich fibrin. Our doctors will carefully assess your oral health to determine whether PRF is right for you.",
+            "It is also important to note that PRF adds an additional cost to your final treatment. However, the additional investment upfront can reduce your risk of complications and follow-up procedures in the future."
+          ]
+        },
+        {
+          "id": "restorative-ozone",
+          "title": "Restorative ozone treatment",
+          "paragraphs": [
+            "One goal we have is to eliminate harmful bacteria in the oral environment. Ozone, or O₃, is a safe, effective disinfectant. We use medical-grade oxygen, made up of 95 percent oxygen and five percent ozone, which is applied directly to the treatment area using a syringe. Ozone has been proven to eradicate nearly every type of pathogen while leaving surrounding tissue unaffected. Common uses include disinfecting the tooth surfaces following cavity removal, disinfecting the tooth surfaces after crown preparation, and perfusing ozone into a socket after an extraction."
+          ]
+        },
+        {
+          "id": "recovery",
+          "title": "Recovery and aftercare",
+          "paragraphs": [
+            "Our staff will provide you with instructions for the care of your extraction site."
+          ]
+        },
+        {
+          "id": "protect-your-oral-health",
+          "title": "Protect your oral health",
+          "paragraphs": [
+            "As biological dentists, our doctors understand the role of oral health in maintaining your whole body health. By providing atraumatic extractions, we preserve your bone structure and the strength of your jaws. You may choose to have platelet-rich fibrin (PRF) therapy to encourage faster healing and minimize chances of infection."
+          ],
+          "contact": "For more information about tooth extractions or the other procedures we perform,"
+        },
+        {
+          "id": "advanced-techniques",
+          "title": "Learn more about our advanced techniques",
+          "paragraphs": [
+            "At Amity Gentle Dental, we have invested in many integrative health technologies to improve your oral and overall health. In addition to PRF, we offer ozone therapy and the Ögram System to minimize trauma and preserve your health after oral surgery."
+          ],
+          "contact": "For more information about our comprehensive scope of care,"
+        }
+      ]
+    },
+    {
+      "slug": "replacing-missing-teeth",
+      "title": "Replacing Missing Teeth",
+      "icon": "smile",
+      "summary": "Bicon and Ceraroot implants, flexible partials, and complete or immediate dentures.",
+      "image": "/images/office/treatment-room-plant.jpg",
+      "imageAlt": "Bright treatment room at Amity Gentle Dental",
+      "sections": [
+        {
+          "id": "implants",
+          "title": "Implants: Bicon and Ceraroot (zirconia)",
+          "paragraphs": [
+            "Amity Gentle Dental now has options for both the Bicon short implants (titanium) and white Ceraroot (zirconia) implants. There are advantages and disadvantages for both. Dr. Clark and Dr. Cox can explain these if you ask, or you can check out the following websites:"
+          ],
+          "links": [
+            {
+              "label": "Bicon",
+              "href": "https://www.bicon.com"
+            },
+            {
+              "label": "Ceraroot",
+              "href": "https://www.ceraroot.com"
+            }
+          ],
+          "videos": [
+            "bicon"
+          ]
+        },
+        {
+          "id": "flexible-partials",
+          "title": "Flexible removable partials",
+          "paragraphs": [
+            "Flexible partials can replace a single tooth or many teeth in an arch when enough solid teeth are present to anchor them. They are very thin and esthetic."
+          ]
+        },
+        {
+          "id": "dentures",
+          "title": "Complete dentures or immediate dentures",
+          "paragraphs": [
+            "When a need for complete dentures arises, we follow the traditional four-step process that results in more predictable and pleasing outcomes. We want our patients to be happy with their chewing and smiling for years to come!",
+            "If you have just a few teeth left and have decided you want a complete denture but don’t want to be without any teeth for months, we will suggest an immediate denture. In that case, your arches will be scanned with a digital scanner, the denture made before extractions, and the denture delivered at the same appointment as the final extractions. A reline may need to be done within the first year as the ridge heals."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "airway-focused-orthodontics",
+      "title": "Airway Focused Orthodontics",
+      "icon": "align",
+      "summary": "Myobrace for children, Damon System brackets, and clear aligners.",
+      "image": "/images/office/waiting-room.jpg",
+      "imageAlt": "Waiting room with a children’s table at Amity Gentle Dental",
+      "sections": [
+        {
+          "id": "healthier-way",
+          "title": "A healthier way to straighten teeth",
+          "paragraphs": [
+            "At Amity Gentle Dental, we are committed to improving your overall health through effective and safe dental treatments. Improving the alignment of your teeth can provide significant health and cosmetic benefits."
+          ],
+          "contact": "To learn more about our orthodontic treatment options from a member of our friendly team,",
+          "image": {
+            "src": "/images/child-dental-visit.jpg",
+            "width": 758,
+            "height": 497,
+            "alt": "A smiling girl in a dental chair"
+          }
+        },
+        {
+          "id": "myobrace",
+          "title": "Myobrace appliances for children (ages 2–20)",
+          "paragraphs": [
+            "The Myobrace system involves soft, comfortable appliances for night-time wear. They train the swallowing muscles, relieve clenching and grinding, encourage nasal breathing, and develop the arches. In some cases, they can eliminate the need for fixed braces in older children."
+          ],
+          "videos": [
+            "myobrace"
+          ]
+        },
+        {
+          "id": "damon-system",
+          "title": "Damon System brackets",
+          "paragraphs": [
+            "When severe crowding is present, the Damon System offers a gentler, faster way of straightening the teeth."
+          ],
+          "links": [
+            {
+              "label": "Learn about the benefits at ormco.com",
+              "href": "https://www.ormco.com"
+            }
+          ],
+          "videos": [
+            "damon"
+          ]
+        },
+        {
+          "id": "clear-aligners",
+          "title": "Clear aligners for minor straightening",
+          "paragraphs": [
+            "At Amity Gentle Dental we have some exciting options for clear aligners that work fast and are less expensive than braces. Talk to our doctors for more information."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sleep-apnea-services",
+      "title": "Sleep Apnea Services",
+      "icon": "moon",
+      "summary": "Airway evaluation, oral appliances, Vivos airway treatment, and Solea laser treatment for snoring.",
+      "image": "/images/office/treatment-hallway.jpg",
+      "imageAlt": "Treatment hallway and imaging area at Amity Gentle Dental",
+      "sections": [
+        {
+          "id": "trouble-breathing",
+          "title": "Trouble breathing at night? You may have sleep apnea",
+          "paragraphs": [
+            "Sleep apnea is a very common and potentially serious sleep disorder. An estimated 22 million Americans have some form of sleep apnea, according to the American Sleep Apnea Association. Common symptoms include snoring loudly or feeling fatigued in the morning or throughout the day. Left untreated, sleep apnea can lead to memory loss and serious heart-related health problems. Dr. Clark can determine if you have this serious sleeping disorder.",
+            "Dr. Clark has practiced dentistry since 1977 and is known for both his compassion and expert dental care."
+          ],
+          "diagram": {
+            "type": "airway",
+            "caption": "In the most common form of sleep apnea, soft tissues relax and inadvertently block off the airway."
+          },
+          "links": [
+            {
+              "label": "American Sleep Apnea Association",
+              "href": "https://www.sleepapnea.org"
+            }
+          ]
+        },
+        {
+          "id": "symptoms",
+          "title": "Symptoms of sleep apnea",
+          "paragraphs": [
+            "During your visit to our Amity dental office, Dr. Clark will ask if you have any of the common symptoms of sleep apnea. Many individuals do not realize that they snore loudly at night. Your sleeping partner may be of help in determining if you:"
+          ],
+          "bullets": [
+            "Snore loudly and repeatedly",
+            "Frequently stop breathing",
+            "Gasp for air"
+          ]
+        },
+        {
+          "id": "daytime-symptoms",
+          "title": "Daytime symptoms",
+          "paragraphs": [
+            "Not every symptom is restricted to when you are asleep, however. You may notice other problems, such as:"
+          ],
+          "bullets": [
+            "Daytime drowsiness",
+            "Insomnia",
+            "Morning headaches",
+            "Daytime irritability"
+          ]
+        },
+        {
+          "id": "risk-factors",
+          "title": "Known risk factors",
+          "paragraphs": [
+            "Obstructive sleep apnea results when the soft tissues of the mouth and throat relax, closing up the airway and cutting off your airflow. Known risk factors for obstructive sleep apnea include:"
+          ],
+          "bullets": [
+            "Excessive weight",
+            "Narrow airway",
+            "Having a large neck",
+            "Tobacco use",
+            "Heavy alcohol consumption",
+            "Advanced age",
+            "Gender (men are two to three times as likely to have sleep apnea)"
+          ]
+        },
+        {
+          "id": "diagnosing",
+          "title": "Diagnosing airway concerns",
+          "paragraphs": [
+            "Many patients come to our office already diagnosed with obstructive sleep apnea (OSA) or sleep-disordered breathing and want to explore their treatment options. If you do not yet have a diagnosis, we can work with a local sleep clinic to determine whether your concerns are tied to sleep apnea. We also have several in-office tests to confirm our suspicions if you notice signs of airway issues.",
+            "Our cone beam computed tomography (CBCT) machine can help us quantify the problem. We also have software that measures the size of your airway and can help us identify obstructions."
+          ]
+        },
+        {
+          "id": "airway-treatment",
+          "title": "Breathe easier with airway treatment",
+          "paragraphs": [
+            "Many health problems can affect your ability to breathe properly at night and get enough oxygen for restoring sleep. This chronic lack of oxygen can cause a wide range of diseases and conditions. At Amity Gentle Dental we specialize in airway-centered dentistry, an approach that focuses on the connection between airway structures and overall health. We offer airway treatment as a way to increase your oxygen levels at night, which gives you more energy and alertness during the day."
+          ],
+          "videos": [
+            "airway-testimonial"
+          ]
+        },
+        {
+          "id": "airway-signs",
+          "title": "Symptoms of airway issues",
+          "paragraphs": [
+            "Every part of the body is connected. Due to this complex interconnectivity, airway issues can have surprising symptoms that other medical health professionals may not consider. As a biological dentist, Dr. Clark is highly aware of these symptoms and includes steps in his dental exams to check for them.",
+            "Airway obstruction can also impact your facial profile, posture, and body temperature. Additionally, if your soft palate and uvula are not readily visible, this may indicate that your airway is restricted. If so, this may inhibit your ability to breathe properly during the day and sleep soundly at night. Some common signs of airway issues include:"
+          ],
+          "bullets": [
+            "Severe wear on the teeth",
+            "Benign bone growths on the inside of the jaw",
+            "Scalloping on the side of the tongue",
+            "A history of excessive dental problems",
+            "Poor sleep"
+          ]
+        },
+        {
+          "id": "severe",
+          "title": "Severe sleep apnea",
+          "paragraphs": [
+            "For most patients with mild to moderate sleep apnea or sleep-disordered breathing, we can use conservative intervention. However, for severe cases, you may need to use a continuous positive airway pressure (CPAP) machine to achieve relief from your symptoms.",
+            "If your sleeping problems are due to airway issues, Dr. Clark may recommend a natural, noninvasive solution to improve your sleep and your overall health. This is the Vivos airway treatment, which has been approved for mild, moderate, and advanced sleep apnea. It uses appliances that expand the arches, creating new bone and opening the airway."
+          ]
+        },
+        {
+          "id": "solea-sleep",
+          "title": "Solea Sleep laser treatment for snoring",
+          "paragraphs": [
+            "Discover Solea laser treatment for snoring, a non-surgical solution to effectively reduce snoring. The innovative procedure, provided by the doctors at Amity Gentle Dental, targets the soft palate, the tissue at the back of the mouth responsible for the vibrations that cause disruptive snoring. The Solea laser works by gently tightening this tissue, leading to a quieter and more restful night’s sleep.",
+            "While the Solea laser is not a treatment for sleep apnea, it can be effective in reducing snoring for many individuals who have adequate airway space but whose soft palate extends too far down the throat."
+          ],
+          "videos": [
+            "solea-sleep"
+          ]
+        },
+        {
+          "id": "do-not-delay",
+          "title": "Do not delay. Treat your symptoms today",
+          "paragraphs": [
+            "Sleep apnea is both a health problem and a quality of life issue. Once Dr. Clark has treated your sleep apnea symptoms using an oral appliance, you can enjoy a more restful sleep and more productive days. Amity Gentle Dental accepts CareCredit® financing to help patients afford treatment."
+          ],
+          "videos": [
+            "oral-appliance"
+          ],
+          "contact": "To schedule your consultation for a custom oral appliance,"
+        }
+      ]
+    }
+  ]
+}

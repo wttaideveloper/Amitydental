@@ -1,10 +1,11 @@
 import { Outlet } from 'react-router-dom'
-import { motion } from 'framer-motion'
+import { MotionConfig, motion } from 'framer-motion'
 import { Navbar } from './Navbar'
 import { Footer } from './Footer'
 
 export function MainLayout() {
   return (
+    <MotionConfig reducedMotion="user">
     <div className="flex min-h-screen flex-col">
       <a
         href="#main-content"
@@ -24,5 +25,6 @@ export function MainLayout() {
       </motion.main>
       <Footer />
     </div>
+    </MotionConfig>
   )
 }

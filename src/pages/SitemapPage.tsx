@@ -1,16 +1,17 @@
 import { Link } from 'react-router-dom'
 import { SEOHead } from '../components/seo/SEOHead'
-import { PageBanner } from '../components/ui/PageBanner'
-import { pageBanners } from '../lib/images'
-import { navigationData } from '../data'
+import { navigationData, servicePagesData } from '../data'
 
-const extra = [{ to: '/privacy-policy', label: 'Privacy policy' }]
+const extra = [
+  ...servicePagesData.data.map((s) => ({ to: `/services/${s.slug}`, label: s.title })),
+  { to: '/patient-forms', label: 'Patient forms' },
+  { to: '/privacy-policy', label: 'Privacy policy' },
+]
 
 export function SitemapPage() {
   return (
     <>
       <SEOHead title="Sitemap | Amity Gentle Dental" description="Sitemap for Amity Gentle Dental." path="/sitemap" />
-      <PageBanner src={pageBanners.sitemap} alt="Site navigation overview" />
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <h1 className="font-display text-4xl font-semibold text-slate-900">Sitemap</h1>
         <ul className="mt-8 space-y-2">

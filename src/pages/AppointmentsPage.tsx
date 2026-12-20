@@ -2,9 +2,10 @@ import { useMemo, useState } from 'react'
 import { SEOHead } from '../components/seo/SEOHead'
 import { FormField } from '../components/ui/FormField'
 import { Button } from '../components/ui/Button'
-import { PageBanner } from '../components/ui/PageBanner'
+import { PageHeader } from '../components/ui/PageHeader'
 import { SmsDisclaimer } from '../components/ui/SmsDisclaimer'
-import { pageBanners } from '../lib/images'
+import { openEmailDraft, telHref } from '../lib/contact'
+import { officePhoto } from '../lib/images'
 import { siteData } from '../data'
 
 type FormState = {
@@ -57,6 +58,15 @@ export function AppointmentsPage() {
       setSubmitted(false)
       return
     }
+    openEmailDraft(`Appointment request from ${form.fullName}`, [
+      `Name: ${form.fullName}`,
+      `Email: ${form.email}`,
+      `Phone: ${form.phone}`,
+      `Preferred date: ${form.preferredDate}`,
+      `Preferred time: ${form.preferredTime}`,
+      `Reason for visit: ${form.reason}`,
+      ...(form.notes ? ['', form.notes] : []),
+    ])
     setSnapshot(form)
     setSubmitted(true)
   }
@@ -68,23 +78,17 @@ export function AppointmentsPage() {
         description="Request an appointment at Amity Gentle Dental. Our team will follow up to confirm availability."
         path="/appointments"
       />
-      <PageBanner src={pageBanners.appointments} alt="Scheduling a dental appointment" />
-      <div className="border-b border-slate-200 bg-white">
-        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">Appointment</p>
-          <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
-            Request an appointment
-          </h1>
-          <p className="mt-6 max-w-3xl text-lg text-slate-600">
-            Submit your preferred time and reason for visiting. We’ll contact you to confirm—no backend is connected yet (Strapi integration comes next).
-          </p>
-        </div>
-      </div>
+      <PageHeader
+        title="Request an appointment"
+        intro="Tell us your preferred time and reason for visiting, and we’ll contact you to confirm."
+        image={officePhoto('front-desk-entrance')}
+        imageAlt="Check-in counter at Amity Gentle Dental"
+      />
 
-      <div className="bg-slate-50 py-14 sm:py-16">
+      <div className="bg-page py-14 sm:py-16">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-5">
-            <h2 className="font-display text-2xl font-semibold text-slate-900">Office details</h2>
+            <h2 className="font-display text-3xl font-extrabold tracking-tight text-slate-900">Office details</h2>
             <p className="mt-3 text-slate-600">
               {siteData.address.line1}
               {siteData.address.line2 ? `, ${siteData.address.line2}` : ''}
@@ -93,7 +97,7 @@ export function AppointmentsPage() {
             </p>
             <p className="mt-4 text-slate-600">
               Phone:{' '}
-              <a className="font-semibold text-brand-800 hover:underline" href={`tel:${siteData.phone.replace(/[^\d+]/g, '')}`}>
+              <a className="font-semibold text-brand-800 hover:underline" href={telHref(siteData.phone)}>
                 {siteData.phone}
               </a>
             </p>
@@ -117,9 +121,10 @@ export function AppointmentsPage() {
                 role="status"
                 aria-live="polite"
               >
-                <h2 className="font-display text-2xl font-semibold text-slate-900">Request received</h2>
+                <h2 className="font-display text-3xl font-extrabold tracking-tight text-slate-900">One more step: press Send</h2>
                 <p className="mt-3 text-slate-700">
-                  Thank you. In production, this would notify the front desk. For now, this is a static demo—your details were not sent anywhere.
+                  Your request should now be open in your email app. We’ll receive it once you press Send there. If
+                  nothing opened, call us at {siteData.phone}.
                 </p>
                 <ul className="mt-6 list-disc space-y-2 pl-5 text-sm text-slate-600">
                   <li>
@@ -137,15 +142,14 @@ export function AppointmentsPage() {
                   onClick={() => {
                     setSubmitted(false)
                     setSnapshot(null)
-                    setForm(initial)
                     setErrors({})
                   }}
                 >
-                  Submit another request
+                  Back to the form
                 </Button>
               </div>
             ) : (
-              <form className="space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm" onSubmit={onSubmit} noValidate>
+              <form className="space-y-5 rounded-[2rem] bg-white p-6 shadow-xl shadow-brand-900/10 sm:p-10" onSubmit={onSubmit} noValidate>
                 <FormField label="Full name" htmlFor="appt-name" error={errors.fullName}>
                   <input
                     id="appt-name"
@@ -153,7 +157,7 @@ export function AppointmentsPage() {
                     autoComplete="name"
                     value={form.fullName}
                     onChange={(e) => setForm({ ...form, fullName: e.target.value })}
-                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
+                    className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
                   />
                 </FormField>
                 <div className="grid gap-5 sm:grid-cols-2">
@@ -165,7 +169,7 @@ export function AppointmentsPage() {
                       autoComplete="email"
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      className="w-full rounded-xl border border-slate-200 px-3 py-2 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
+                      className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
                     />
                   </FormField>
                   <FormField label="Phone" htmlFor="appt-phone" error={errors.phone} hint="We’ll only use this to confirm your visit.">
@@ -176,7 +180,7 @@ export function AppointmentsPage() {
                       autoComplete="tel"
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                      className="w-full rounded-xl border border-slate-200 px-3 py-2 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
+                      className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
                     />
                   </FormField>
                 </div>
@@ -188,7 +192,7 @@ export function AppointmentsPage() {
                       type="date"
                       value={form.preferredDate}
                       onChange={(e) => setForm({ ...form, preferredDate: e.target.value })}
-                      className="w-full rounded-xl border border-slate-200 px-3 py-2 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
+                      className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
                     />
                   </FormField>
                   <FormField label="Preferred time" htmlFor="appt-time" error={errors.preferredTime}>
@@ -197,7 +201,7 @@ export function AppointmentsPage() {
                       name="preferredTime"
                       value={form.preferredTime}
                       onChange={(e) => setForm({ ...form, preferredTime: e.target.value })}
-                      className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
+                      className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
                     >
                       <option value="">Select a window</option>
                       <option value="Morning">Morning</option>
@@ -212,7 +216,7 @@ export function AppointmentsPage() {
                     name="reason"
                     value={form.reason}
                     onChange={(e) => setForm({ ...form, reason: e.target.value })}
-                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
+                    className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
                     placeholder="Cleaning, tooth pain, consultation…"
                   />
                 </FormField>
@@ -223,7 +227,7 @@ export function AppointmentsPage() {
                     rows={4}
                     value={form.notes}
                     onChange={(e) => setForm({ ...form, notes: e.target.value })}
-                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
+                    className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none ring-brand-600/0 transition focus:ring-2 focus:ring-brand-600"
                   />
                 </FormField>
                 <div>
@@ -245,7 +249,7 @@ export function AppointmentsPage() {
                   ) : null}
                 </div>
                 <Button type="submit" className="w-full sm:w-auto">
-                  Submit request
+                  Write request email
                 </Button>
               </form>
             )}

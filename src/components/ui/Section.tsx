@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { Container } from '../layout/Container'
+import { Swoosh } from './Smile'
 
 type SectionProps = {
   id?: string
@@ -9,17 +10,13 @@ type SectionProps = {
   children: ReactNode
   className?: string
   align?: 'left' | 'center'
-  /** Surface behind section */
   surface?: 'default' | 'muted' | 'brand'
 }
 
 const surfaceClass = {
-  default:
-    'bg-white/90 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.85)] backdrop-blur-[2px]',
-  muted:
-    'bg-gradient-to-b from-[#f3f7fd] via-[#eef3fa] to-[#e8eef6] shadow-[inset_0_1px_0_0_rgba(255,255,255,0.5)]',
-  brand:
-    'bg-gradient-to-br from-brand-50/95 via-white to-lime-50/45 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.8)]',
+  default: 'bg-white',
+  muted: 'bg-page',
+  brand: 'bg-brand-50',
 } as const
 
 export function Section({
@@ -32,15 +29,18 @@ export function Section({
   align = 'left',
   surface = 'default',
 }: SectionProps) {
-  const headerAlign = align === 'center' ? 'text-center mx-auto' : ''
-
   return (
     <section id={id} className={`section-y ${surfaceClass[surface]} ${className}`}>
       <Container>
-        <header className={`section-inner-gap max-w-3xl ${headerAlign}`}>
-          {eyebrow ? <p className="text-eyebrow">{eyebrow}</p> : null}
-          <h2 className="text-h2 mt-2">{title}</h2>
-          {description ? <p className="text-body mt-4 max-w-2xl">{description}</p> : null}
+        <header
+          className={`mb-10 grid gap-x-12 gap-y-5 ${align === 'center' ? 'justify-items-center text-center' : 'lg:grid-cols-2 lg:items-end'}`}
+        >
+          <div>
+            {eyebrow ? <p className="text-eyebrow mb-2">{eyebrow}</p> : null}
+            <h2 className="text-h2">{title}</h2>
+            <Swoosh className={`mt-4 ${align === 'center' ? 'mx-auto' : ''}`} />
+          </div>
+          {description ? <p className="text-body">{description}</p> : null}
         </header>
         {children}
       </Container>

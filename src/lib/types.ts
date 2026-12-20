@@ -21,11 +21,6 @@ export interface SiteInfo {
   }
   phone: string
   email: string
-  social?: {
-    facebook: string
-    linkedin: string
-    google: string
-  }
   credit?: {
     copyrightYear: number
     designer: string
@@ -103,4 +98,31 @@ export interface SoleasleepContent {
   sections: { title: string; body: string[] }[]
   faq: { q: string; a: string }[]
   seo: SeoMeta
+}
+
+export interface ServicePageSection {
+  id: string
+  title: string
+  paragraphs: string[]
+  bullets?: string[]
+  links?: { label: string; href: string }[]
+  /** Paragraphs shown below the bullets */
+  after?: string[]
+  /** Lead-in to "contact our office online or call ..." */
+  contact?: string
+  image?: { src: string; alt: string; width: number; height: number; caption?: string }
+  diagram?: { type: 'airway'; caption: string }
+  /** Ids from data/videos.json */
+  videos?: string[]
+}
+
+export interface ServicePage {
+  slug: string
+  title: string
+  icon: string
+  summary: string
+  intro?: string
+  image: string
+  imageAlt: string
+  sections: ServicePageSection[]
 }

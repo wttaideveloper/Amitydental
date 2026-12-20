@@ -1,22 +1,19 @@
 import { Link } from 'react-router-dom'
 import type { ReactNode } from 'react'
 
-type Variant = 'primary' | 'secondary' | 'ghost' | 'onDark'
+type Variant = 'primary' | 'accent' | 'secondary' | 'ghost' | 'onDark'
 type Size = 'sm' | 'md' | 'lg'
 
 const base =
-  'inline-flex items-center justify-center gap-2 rounded-2xl font-semibold tracking-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400/90 focus-visible:ring-offset-2 focus-visible:ring-offset-[#f4f7fc] disabled:pointer-events-none disabled:opacity-50'
+  'inline-flex items-center justify-center gap-2 rounded-full font-semibold tracking-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-500 focus-visible:ring-offset-2 focus-visible:ring-offset-[#f4f7fc] disabled:pointer-events-none disabled:opacity-50'
 
 const variants: Record<Variant, string> = {
-  primary:
-    'bg-gradient-to-b from-brand-500 to-brand-700 text-white shadow-lg shadow-brand-700/25 ring-1 ring-white/15 hover:from-brand-600 hover:to-brand-800 hover:shadow-xl hover:shadow-brand-800/30 active:scale-[0.98]',
-  secondary:
-    'border border-slate-200/90 bg-white/95 text-slate-900 shadow-md shadow-slate-900/5 ring-1 ring-slate-900/[0.04] backdrop-blur-sm hover:border-brand-300/90 hover:bg-gradient-to-b hover:from-white hover:to-brand-50/80 hover:text-brand-900 hover:shadow-lg',
-  ghost:
-    'text-brand-800 hover:bg-brand-50/90 hover:ring-1 hover:ring-brand-200/70',
-  /** Solid white control on brand blue (nav CTA, footer on dark band) */
-  onDark:
-    'bg-white text-brand-600 shadow-md shadow-black/15 ring-1 ring-white/50 hover:bg-white/95 hover:shadow-lg active:scale-[0.98] focus-visible:ring-lime-300/90 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-600',
+  primary: 'bg-brand-600 text-white hover:bg-brand-800 active:scale-[0.98]',
+  /** Bright green, for use on dark photos */
+  accent: 'bg-lime-400 text-brand-950 hover:bg-white active:scale-[0.98]',
+  secondary: 'border-2 border-brand-600 bg-transparent text-brand-700 hover:bg-brand-600 hover:text-white',
+  ghost: 'text-brand-800 hover:bg-brand-50',
+  onDark: 'bg-white text-brand-700 hover:bg-lime-400 hover:text-brand-950 active:scale-[0.98]',
 }
 
 const sizes: Record<Size, string> = {

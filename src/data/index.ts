@@ -1,22 +1,27 @@
+import videosJson from './videos.json'
 import type {
   BlogPost,
   Navigation,
   Service,
+  ServicePage,
   SiteInfo,
   SoleasleepContent,
   TeamMember,
   Testimonial,
 } from '../lib/types'
 import about from './about.json'
+import biologicalDentistry from './biologicalDentistry.json'
 import blog from './blog.json'
 import completeServices from './completeServices.json'
 import featuredServices from './featuredServices.json'
 import mercuryContent from './mercuryContent.json'
 import navigation from './navigation.json'
+import officeGalleryFile from './officeGallery.json'
 import patientForms from './patientForms.json'
 import personalMessage from './personalMessage.json'
 import approach from './approach.json'
 import serviceDetails from './serviceDetails.json'
+import servicePages from './servicePages.json'
 import services from './services.json'
 import site from './site.json'
 import soleasleep from './soleasleep.json'
@@ -36,6 +41,9 @@ export const aboutData = about as {
   values: { title: string; text: string }[]
   seo: { title: string; description: string }
 }
+export const biologicalData = biologicalDentistry
+export const officeGallery: { file: string; alt: string }[] = officeGalleryFile
+export const servicePagesData = servicePages as { title: string; intro: string; data: ServicePage[] }
 export const servicesData = services.data as Service[]
 export const testimonialsData = testimonialsFile.data as Testimonial[]
 export const patientReviewsSection = {
@@ -143,6 +151,10 @@ export function getServiceBySlug(slug: string): Service | undefined {
   return servicesData.find((s) => s.slug === slug)
 }
 
+export function getServicePageBySlug(slug: string): ServicePage | undefined {
+  return servicePagesData.data.find((s) => s.slug === slug)
+}
+
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return blogData.find((p) => p.slug === slug)
 }
@@ -150,3 +162,24 @@ export function getPostBySlug(slug: string): BlogPost | undefined {
 export function getServiceDetailBySlug(slug: string) {
   return serviceDetailsData.find((s) => s.slug === slug)
 }
+
+export type SiteVideo = {
+  id: string
+  title: string
+  label: string
+  caption?: string
+  /** YouTube link, Vimeo link, or a video file */
+  url: string
+  /** Still picture; YouTube links get one automatically */
+  poster?: string
+}
+export const videosData: {
+  homeTitle: string
+  homeVideos: string[]
+  homeTreatmentTitle: string
+  homeTreatmentVideos: string[]
+  treatmentTitle: string
+  treatmentIntro: string
+  treatmentVideos: string[]
+  items: SiteVideo[]
+} = videosJson

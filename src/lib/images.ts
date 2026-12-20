@@ -27,6 +27,11 @@ export const local = {
   technologyDental: '/images/technology-dental.png',
 } as const
 
+/** Practice photos in /public/images/office (listed in data/officeGallery.json) */
+export function officePhoto(name: string) {
+  return `/images/office/${name}.jpg`
+}
+
 /** Generated page hero strips — inner routes */
 export const pageBanners = {
   contact: '/images/page-contact-banner.png',
