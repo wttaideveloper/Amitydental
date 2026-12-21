@@ -9,6 +9,7 @@ import type {
   TeamMember,
   Testimonial,
 } from '../lib/types'
+import type { TreatmentArtKind } from '../components/ui/TreatmentArt'
 import about from './about.json'
 import biologicalDentistry from './biologicalDentistry.json'
 import blog from './blog.json'
@@ -170,8 +171,8 @@ export type SiteVideo = {
   caption?: string
   /** YouTube link, Vimeo link, or a video file */
   url: string
-  /** Still picture; YouTube links get one automatically */
-  poster?: string
+  /** Which treatment drawing the card shows */
+  art: TreatmentArtKind
 }
 export const videosData: {
   homeTitle: string
@@ -182,4 +183,4 @@ export const videosData: {
   treatmentIntro: string
   treatmentVideos: string[]
   items: SiteVideo[]
-} = videosJson
+} = videosJson as typeof videosJson & { items: SiteVideo[] }

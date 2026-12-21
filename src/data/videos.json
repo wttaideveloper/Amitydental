@@ -32,112 +32,128 @@
       "id": "mercury-testimonial",
       "title": "Mercury filling removal",
       "label": "Patient testimonial",
-      "url": "https://www.youtube.com/watch?v=Bu8N4ODA-xY"
+      "url": "https://www.youtube.com/watch?v=Bu8N4ODA-xY",
+      "art": "filling"
     },
     {
       "id": "airway-testimonial",
       "title": "Airway treatment",
       "label": "Patient testimonial",
       "caption": "With the help of oral appliances, patients can experience better breathing, a better complexion, and better health.",
-      "url": "https://www.youtube.com/watch?v=zGcy6ud1Ppg"
+      "url": "https://www.youtube.com/watch?v=zGcy6ud1Ppg",
+      "art": "airway"
     },
     {
       "id": "implant-testimonial",
       "title": "Root canals and an implant",
       "label": "Patient testimonial",
       "caption": "A patient with two bad root canals who needed an implant.",
-      "url": "https://www.youtube.com/watch?v=X9QacQwNlTA"
+      "url": "https://www.youtube.com/watch?v=X9QacQwNlTA",
+      "art": "implant"
     },
     {
       "id": "smoking-tooth",
       "title": "The “smoking tooth” video",
       "label": "Educational video",
       "caption": "From the International Academy of Oral Medicine and Toxicology (IAOMT).",
-      "url": "https://www.youtube.com/watch?v=Bw94F94FZqA"
+      "url": "https://www.youtube.com/watch?v=Bw94F94FZqA",
+      "art": "smoking"
     },
     {
       "id": "xrays",
       "title": "Why dental x-rays help",
       "label": "Treatment video",
       "caption": "From the American Dental Association.",
-      "url": "https://www.youtube.com/watch?v=KLwwzSnlaPc"
+      "url": "https://www.youtube.com/watch?v=KLwwzSnlaPc",
+      "art": "xray"
     },
     {
       "id": "gum-screening",
       "title": "Checking for gum disease",
       "label": "Treatment video",
       "caption": "From the American Dental Association.",
-      "url": "https://www.youtube.com/watch?v=PKRRRPwr_rk"
+      "url": "https://www.youtube.com/watch?v=PKRRRPwr_rk",
+      "art": "gums"
     },
     {
       "id": "scaling",
       "title": "Scaling and root planing",
       "label": "Treatment video",
       "caption": "From the American Dental Association.",
-      "url": "https://www.youtube.com/watch?v=RS1OjwhAMRM"
+      "url": "https://www.youtube.com/watch?v=RS1OjwhAMRM",
+      "art": "cleaning"
     },
     {
       "id": "solea",
       "title": "Solea dental laser",
       "label": "Treatment video",
       "caption": "From Convergent Dental, maker of the Solea laser.",
-      "url": "https://www.youtube.com/watch?v=1LTVYgewG7g"
+      "url": "https://www.youtube.com/watch?v=1LTVYgewG7g",
+      "art": "laser"
     },
     {
       "id": "smart",
       "title": "Safe mercury filling removal",
       "label": "Treatment video",
       "caption": "From the International Academy of Oral Medicine and Toxicology (IAOMT).",
-      "url": "https://www.youtube.com/watch?v=NFjQtf5eWkc"
+      "url": "https://www.youtube.com/watch?v=NFjQtf5eWkc",
+      "art": "filling"
     },
     {
       "id": "crowns",
       "title": "Dental crowns",
       "label": "Treatment video",
       "caption": "From the American Dental Association.",
-      "url": "https://www.youtube.com/watch?v=WLDn4AU9Dm8"
+      "url": "https://www.youtube.com/watch?v=WLDn4AU9Dm8",
+      "art": "crown"
     },
     {
       "id": "extraction",
       "title": "Tooth extraction",
       "label": "Treatment video",
       "caption": "From the American Dental Association.",
-      "url": "https://www.youtube.com/watch?v=EERz5Urr-E8"
+      "url": "https://www.youtube.com/watch?v=EERz5Urr-E8",
+      "art": "extraction"
     },
     {
       "id": "bicon",
       "title": "Bicon short implants",
       "label": "Treatment video",
       "caption": "From Bicon, maker of the implants.",
-      "url": "https://www.youtube.com/watch?v=44gZpcXi5YU"
+      "url": "https://www.youtube.com/watch?v=44gZpcXi5YU",
+      "art": "implant"
     },
     {
       "id": "myobrace",
       "title": "Myobrace for children",
       "label": "Treatment video",
       "caption": "From Myobrace, maker of the appliances.",
-      "url": "https://www.youtube.com/watch?v=jkivJ0daJ1I"
+      "url": "https://www.youtube.com/watch?v=jkivJ0daJ1I",
+      "art": "braces"
     },
     {
       "id": "damon",
       "title": "Damon System braces",
       "label": "Treatment video",
       "caption": "From Ormco, maker of the Damon System.",
-      "url": "https://www.youtube.com/watch?v=s__fZOt3zMY"
+      "url": "https://www.youtube.com/watch?v=s__fZOt3zMY",
+      "art": "braces"
     },
     {
       "id": "oral-appliance",
       "title": "Oral appliances for sleep apnea",
       "label": "Treatment video",
       "caption": "From the American Academy of Dental Sleep Medicine.",
-      "url": "https://www.youtube.com/watch?v=jP5IxFzIMzU"
+      "url": "https://www.youtube.com/watch?v=jP5IxFzIMzU",
+      "art": "airway"
     },
     {
       "id": "solea-sleep",
       "title": "Solea Sleep for snoring",
       "label": "Treatment video",
       "caption": "From Convergent Dental, maker of the Solea laser. The patient shown was treated at another office.",
-      "url": "https://www.youtube.com/watch?v=kofi_Am1sLA"
+      "url": "https://www.youtube.com/watch?v=kofi_Am1sLA",
+      "art": "sleep"
     }
   ]
 }

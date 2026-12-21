@@ -10,9 +10,3 @@ export function videoEmbedUrl(url: string): string | null {
   const vimeo = url.match(/vimeo\.com\/(?:video\/)?(\d+)/)
   return vimeo ? `https://player.vimeo.com/video/${vimeo[1]}?autoplay=1` : null
 }
-
-/** Still picture for a YouTube video; other links need their own `poster` */
-export function videoPoster(url: string): string | undefined {
-  const youtube = youtubeId(url)
-  return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : undefined
-}
