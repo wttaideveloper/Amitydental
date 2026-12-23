@@ -10,6 +10,7 @@ import type { TeamMember } from '../lib/types'
 /** Add an entry here when a doctor's portrait arrives; until then their initials are shown. */
 const portraits: Record<string, string> = {
   'team-clark': images.drPortrait,
+  'team-cox': images.drCoxPortrait,
 }
 
 function Portrait({ doctor }: { doctor: TeamMember }) {
@@ -19,9 +20,9 @@ function Portrait({ doctor }: { doctor: TeamMember }) {
       <img
         src={src}
         alt={doctor.imageAlt}
-        width={1024}
-        height={473}
-        className="aspect-[4/5] w-full rounded-t-[2rem] rounded-b-[50%_22%] object-cover object-[38%_center]"
+        width={1088}
+        height={1360}
+        className="aspect-[4/5] w-full rounded-t-[2rem] rounded-b-[50%_22%] object-cover"
       />
     )
   }
@@ -79,7 +80,7 @@ export function DoctorsPage() {
   return (
     <>
       <SEOHead
-        title="Our Doctors & Staff | Amity Gentle Dental"
+        title="Biological Dentists Dr. Clark & Dr. Cox | Amity Gentle Dental"
         description="Meet Dr. Chester V. Clark Jr. and Dr. Lewis Cox, biological dentists in Amity, AR."
         path="/doctors"
       />
@@ -90,6 +91,17 @@ export function DoctorsPage() {
         imageAlt="Reception area at Amity Gentle Dental"
         nextFill="text-white"
       />
+      <section className="bg-white pt-12 lg:pt-16">
+        <Container>
+          <img
+            src={images.teamPhoto}
+            alt="The doctors and staff of Amity Gentle Dental on the front porch of the office"
+            width={1600}
+            height={739}
+            className="h-auto w-full rounded-[2rem]"
+          />
+        </Container>
+      </section>
       <div className="bg-white">
         {teamData.map((d) => (
           <DoctorProfile key={d.id} doctor={d} />

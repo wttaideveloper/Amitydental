@@ -9,28 +9,28 @@
       "id": "adult-en",
       "label": "Adult Form",
       "language": "English",
-      "href": "",
+      "href": "/forms/adult-english.pdf",
       "variant": "green"
     },
     {
       "id": "child-en",
       "label": "Child Form",
       "language": "English",
-      "href": "",
+      "href": "/forms/child-english.pdf",
       "variant": "green"
     },
     {
       "id": "adult-es",
-      "label": "Formularios por los adultos",
+      "label": "Formulario para adultos",
       "language": "Español",
-      "href": "",
+      "href": "/forms/adult-spanish.pdf",
       "variant": "blue"
     },
     {
       "id": "child-es",
-      "label": "Formularios por los Niños",
+      "label": "Formulario para niños",
       "language": "Español",
-      "href": "",
+      "href": "/forms/child-spanish.pdf",
       "variant": "blue"
     }
   ],

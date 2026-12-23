@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, Contact, Star } from 'lucide-react'
 import { Container } from '../components/layout/Container'
@@ -30,7 +31,7 @@ const facts = [
   { value: '2', label: 'Languages spoken: English and Spanish' },
 ]
 
-const reviewStyles = ['bg-brand-600 text-white', 'bg-white text-slate-800 lg:translate-y-8', 'bg-lime-400 text-brand-950']
+const reviewStyles = ['bg-brand-600 text-white', 'bg-white text-slate-800', 'bg-lime-400 text-brand-950']
 
 /** Wide tiles in the four-column services grid, by position */
 const wideTiles = new Set([0, 5, 6])
@@ -64,10 +65,12 @@ function Hero() {
           <h1 className="font-display text-[clamp(2.75rem,7.2vw,6rem)] font-extrabold leading-[0.98] tracking-[-0.04em]">
             A Christian
             <br />
-            Dental <span className="text-lime-400">Practice</span>
+            <span className="text-lime-400">Biological</span>
+            <br />
+            Dental Practice
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/90 sm:text-xl">
-            Serving Amity, AR and surrounding communities with complete, biocompatible care.
+            Your biological dentists in Amity, AR, serving surrounding communities with complete, biocompatible care.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Button to="/appointments" variant="accent" size="lg">
@@ -87,6 +90,33 @@ function Hero() {
   )
 }
 
+const firstReviews = 6
+
+function Reviews() {
+  const [all, setAll] = useState(false)
+  return (
+    <>
+      <div className="gap-5 sm:columns-2 lg:columns-3">
+        {(all ? testimonialsData : testimonialsData.slice(0, firstReviews)).map((t, i) => (
+          <figure key={t.id} className={`mb-5 break-inside-avoid rounded-[2rem] p-8 ${reviewStyles[i % reviewStyles.length]}`}>
+            <Star className="h-7 w-7 fill-current" aria-hidden />
+            <blockquote className="mt-5 text-lg font-medium leading-relaxed">“{t.quote}”</blockquote>
+            <figcaption className="mt-6 font-bold">{t.author}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <button
+        type="button"
+        aria-expanded={all}
+        onClick={() => setAll(!all)}
+        className="mx-auto mt-6 flex cursor-pointer items-center rounded-full bg-white px-7 py-3.5 font-semibold text-brand-900 transition-colors hover:bg-lime-400"
+      >
+        {all ? 'Show fewer reviews' : `Show all ${testimonialsData.length} reviews`}
+      </button>
+    </>
+  )
+}
+
 export function HomePage() {
   return (
     <>
@@ -103,38 +133,6 @@ export function HomePage() {
           ))}
         </dl>
       </Container>
-
-      <Section title={servicePagesData.title} description={servicePagesData.intro} surface="muted">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {servicePagesData.data.map((s, i) => (
-            <Reveal key={s.slug} delay={(i % 4) * 0.07} className={wideTiles.has(i) ? 'lg:col-span-2' : ''}>
-              <ServiceCard service={s} className="h-full" />
-            </Reveal>
-          ))}
-          <Reveal className="sm:col-span-1 lg:col-span-2">
-            <Link
-              to="/contact"
-              className="group flex h-full min-h-72 flex-col justify-between rounded-[2rem] rounded-br-[8rem] bg-lime-400 p-6 text-brand-950 transition-colors hover:bg-lime-500 focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-brand-600"
-            >
-              <div className="flex items-start justify-between">
-                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-brand-950 text-white">
-                  <Contact className="h-6 w-6" aria-hidden />
-                </span>
-                <ArrowUpRight
-                  className="h-8 w-8 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
-                  aria-hidden
-                />
-              </div>
-              <div className="max-w-xs">
-                <h3 className="font-display text-2xl font-bold leading-tight tracking-tight">
-                  Contact Information &amp; Forms
-                </h3>
-                <p className="mt-2 text-sm">Find us, send a message, or get patient forms.</p>
-              </div>
-            </Link>
-          </Reveal>
-        </div>
-      </Section>
 
       <section className="section-y overflow-hidden bg-white">
         <Container className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
@@ -168,6 +166,38 @@ export function HomePage() {
         </Container>
       </section>
 
+      <Section title={servicePagesData.title} description={servicePagesData.intro} surface="muted">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {servicePagesData.data.map((s, i) => (
+            <Reveal key={s.slug} delay={(i % 4) * 0.07} className={wideTiles.has(i) ? 'lg:col-span-2' : ''}>
+              <ServiceCard service={s} className="h-full" />
+            </Reveal>
+          ))}
+          <Reveal className="sm:col-span-1 lg:col-span-2">
+            <Link
+              to="/contact"
+              className="group flex h-full min-h-72 flex-col justify-between rounded-[2rem] rounded-br-[8rem] bg-lime-400 p-6 text-brand-950 transition-colors hover:bg-lime-500 focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-brand-600"
+            >
+              <div className="flex items-start justify-between">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-brand-950 text-white">
+                  <Contact className="h-6 w-6" aria-hidden />
+                </span>
+                <ArrowUpRight
+                  className="h-8 w-8 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
+                  aria-hidden
+                />
+              </div>
+              <div className="max-w-xs">
+                <h3 className="font-display text-2xl font-bold leading-tight tracking-tight">
+                  Contact Information &amp; Forms
+                </h3>
+                <p className="mt-2 text-sm">Find us, send a message, or get patient forms.</p>
+              </div>
+            </Link>
+          </Reveal>
+        </div>
+      </Section>
+
       <section className="smile-cut relative bg-brand-950 text-white">
         <Container className="pb-32 pt-20 lg:pb-52 lg:pt-28">
           <h2 className="text-display max-w-2xl">{technologyData.title}</h2>
@@ -182,10 +212,10 @@ export function HomePage() {
           <Reveal className="lg:col-span-5">
             <img
               src={images.drPortrait}
-              alt="Dr. Chester V. Clark Jr. in front of the Amity Gentle Dental sign"
-              width={1024}
-              height={473}
-              className="mx-auto aspect-[4/5] w-full max-w-md rounded-t-[2rem] rounded-b-[50%_22%] object-cover object-[38%_center]"
+              alt="Dr. Chester V. Clark Jr., biological dentist"
+              width={1088}
+              height={1360}
+              className="mx-auto aspect-[4/5] w-full max-w-md rounded-t-[2rem] rounded-b-[50%_22%] object-cover"
               loading="lazy"
             />
           </Reveal>
@@ -205,15 +235,7 @@ export function HomePage() {
       </section>
 
       <Section eyebrow="Supported and loved" title="Real patient reviews" surface="brand" className="lg:pb-32">
-        <div className="grid gap-5 lg:grid-cols-3">
-          {testimonialsData.map((t, i) => (
-            <figure key={t.id} className={`flex flex-col rounded-[2rem] p-8 ${reviewStyles[i % reviewStyles.length]}`}>
-              <Star className="h-7 w-7 fill-current" aria-hidden />
-              <blockquote className="mt-5 flex-1 text-lg font-medium leading-relaxed">“{t.quote}”</blockquote>
-              <figcaption className="mt-6 font-bold">{t.author}</figcaption>
-            </figure>
-          ))}
-        </div>
+        <Reviews />
       </Section>
 
       <Section title={videosData.homeTitle}>

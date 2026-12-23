@@ -1,6 +1,6 @@
 {
   "title": "Our Complete Services",
-  "intro": "If you are experiencing pain, sleeping issues, or health problems, or desire to improve the look of your smile by replacing missing teeth or straightening your teeth, our doctors can discuss with you any of these dental services you are concerned about.",
+  "intro": "As a biological dental practice, we care for your whole body, not just your smile. If you are experiencing pain, sleeping issues, or health problems, or desire to improve the look of your smile by replacing missing teeth or straightening your teeth, our doctors can discuss with you any of these dental services you are concerned about.",
   "data": [
     {
       "slug": "diagnostic-services",
@@ -34,7 +34,8 @@
             }
           ]
         }
-      ]
+      ],
+      "seoTitle": "Low-Radiation Dental X-Rays"
     },
     {
       "slug": "gum-disease-treatment",
@@ -79,7 +80,8 @@
             "We often use ozone to help destroy the pathogens in your gum crevices when treating periodontal disease. Ozone is known to kill nearly every type of pathogen and can enhance the healing in your gums after the hygienist completes your deep cleaning."
           ]
         }
-      ]
+      ],
+      "seoTitle": "Biological Gum Disease Treatment"
     },
     {
       "slug": "restoring-teeth",
@@ -120,7 +122,6 @@
             "We’ve had many, many patients tell us of improved immune function and dozens of other positive health-restoring results of having their mercury fillings safely removed."
           ],
           "videos": [
-            "mercury-testimonial",
             "smoking-tooth"
           ]
         },
@@ -167,9 +168,6 @@
             "Once the new filling is completed, you will be provided with activated charcoal to swish and swallow. This can bind with any mercury molecules in your GI tract that escaped the suction devices. We also recommend that patients take lypo-spheric vitamin C capsules to further aid the detoxification process.",
             "Depending on how many and how large the fillings are, several can be removed and replaced at each appointment. We usually schedule no more than 90-minute appointments for mercury removal.",
             "We often hear that if patients had understood that removing their old silver fillings could be such a simple, comfortable experience, they would have done it years ago. Choose a practice that makes your long-term health their top priority. The team at Amity Gentle Dental provides assistance in both English and Spanish."
-          ],
-          "videos": [
-            "smart"
           ]
         },
         {
@@ -182,7 +180,8 @@
             "crowns"
           ]
         }
-      ]
+      ],
+      "seoTitle": "Mercury-Safe Biological Fillings & Crowns"
     },
     {
       "slug": "oral-surgery",
@@ -251,10 +250,10 @@
             "Once we have the PRF clot, we can manipulate it into the proper form based on the type of treatment you received. At the end of your extraction or implant placement procedure, the doctors will place the plug or membrane. As you heal, your body will naturally absorb the PRF."
           ],
           "image": {
-            "src": "/images/prf-centrifuge.jpg",
-            "width": 756,
-            "height": 503,
-            "alt": "A gloved hand placing blood sample tubes into a centrifuge",
+            "src": "/images/bio-prf-centrifuge.jpg",
+            "width": 1200,
+            "height": 1000,
+            "alt": "The Bio-PRF centrifuge at Amity Gentle Dental, with its lid open",
             "caption": "By spinning a sample of blood at a high speed, the centrifuge separates out its components into distinct layers, allowing us to concentrate high levels of platelets."
           }
         },
@@ -312,7 +311,8 @@
           ],
           "contact": "For more information about our comprehensive scope of care,"
         }
-      ]
+      ],
+      "seoTitle": "Biological Oral Surgery & Extractions"
     },
     {
       "slug": "replacing-missing-teeth",
@@ -357,7 +357,8 @@
             "If you have just a few teeth left and have decided you want a complete denture but don’t want to be without any teeth for months, we will suggest an immediate denture. In that case, your arches will be scanned with a digital scanner, the denture made before extractions, and the denture delivered at the same appointment as the final extractions. A reline may need to be done within the first year as the ridge heals."
           ]
         }
-      ]
+      ],
+      "seoTitle": "Biological Dental Implants & Dentures"
     },
     {
       "slug": "airway-focused-orthodontics",
@@ -373,13 +374,7 @@
           "paragraphs": [
             "At Amity Gentle Dental, we are committed to improving your overall health through effective and safe dental treatments. Improving the alignment of your teeth can provide significant health and cosmetic benefits."
           ],
-          "contact": "To learn more about our orthodontic treatment options from a member of our friendly team,",
-          "image": {
-            "src": "/images/child-dental-visit.jpg",
-            "width": 758,
-            "height": 497,
-            "alt": "A smiling girl in a dental chair"
-          }
+          "contact": "To learn more about our orthodontic treatment options from a member of our friendly team,"
         },
         {
           "id": "myobrace",
@@ -387,6 +382,12 @@
           "paragraphs": [
             "The Myobrace system involves soft, comfortable appliances for night-time wear. They train the swallowing muscles, relieve clenching and grinding, encourage nasal breathing, and develop the arches. In some cases, they can eliminate the need for fixed braces in older children."
           ],
+          "image": {
+            "src": "/images/myobrace-child.jpg",
+            "width": 1400,
+            "height": 934,
+            "alt": "A child putting in a clear Myobrace appliance"
+          },
           "videos": [
             "myobrace"
           ]
@@ -414,7 +415,8 @@
             "At Amity Gentle Dental we have some exciting options for clear aligners that work fast and are less expensive than braces. Talk to our doctors for more information."
           ]
         }
-      ]
+      ],
+      "seoTitle": "Airway Focused Orthodontics"
     },
     {
       "slug": "sleep-apnea-services",
@@ -542,11 +544,12 @@
             "Sleep apnea is both a health problem and a quality of life issue. Once Dr. Clark has treated your sleep apnea symptoms using an oral appliance, you can enjoy a more restful sleep and more productive days. Amity Gentle Dental accepts CareCredit® financing to help patients afford treatment."
           ],
           "videos": [
-            "oral-appliance"
+            "sleep-apnea-story"
           ],
           "contact": "To schedule your consultation for a custom oral appliance,"
         }
-      ]
+      ],
+      "seoTitle": "Sleep Apnea Services"
     }
   ]
 }

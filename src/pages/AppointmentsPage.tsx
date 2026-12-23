@@ -75,7 +75,7 @@ export function AppointmentsPage() {
     <>
       <SEOHead
         title="Appointment | Amity Gentle Dental"
-        description="Request an appointment at Amity Gentle Dental. Our team will follow up to confirm availability."
+        description="Request an appointment with a biological dentist at Amity Gentle Dental in Amity, AR. Our team will follow up to confirm availability."
         path="/appointments"
       />
       <PageHeader

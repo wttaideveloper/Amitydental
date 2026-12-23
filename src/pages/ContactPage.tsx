@@ -64,7 +64,7 @@ export function ContactPage() {
     <>
       <SEOHead
         title="Contact Us | Amity Gentle Dental"
-        description="Contact Amity Gentle Dental in Amity, AR."
+        description="Contact Amity Gentle Dental, a biological dental practice in Amity, AR."
         path="/contact"
       />
       <PageHeader

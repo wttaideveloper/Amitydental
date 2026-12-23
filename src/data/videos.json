@@ -1,39 +1,63 @@
 {
   "homeTitle": "Patient stories",
   "homeVideos": [
-    "mercury-testimonial",
-    "airway-testimonial",
-    "implant-testimonial"
+    "patient-story-1",
+    "patient-story-2",
+    "patient-story-3"
   ],
   "homeTreatmentTitle": "See how treatments work",
   "homeTreatmentVideos": [
     "solea",
-    "smart",
+    "bicon",
     "solea-sleep"
   ],
   "treatmentTitle": "Treatment videos",
-  "treatmentIntro": "Short videos about the treatments we offer, from dental associations and the companies that make the equipment.",
+  "treatmentIntro": "Short videos about the treatments we offer, from our own patients, dental associations, and the companies that make the equipment.",
   "treatmentVideos": [
     "xrays",
     "gum-screening",
     "scaling",
     "solea",
-    "smart",
     "crowns",
     "extraction",
     "bicon",
     "myobrace",
     "damon",
-    "oral-appliance",
+    "sleep-apnea-story",
     "solea-sleep"
   ],
   "items": [
     {
-      "id": "mercury-testimonial",
-      "title": "Mercury filling removal",
+      "id": "patient-story-1",
+      "title": "Patient story 1",
       "label": "Patient testimonial",
-      "url": "https://www.youtube.com/watch?v=Bu8N4ODA-xY",
-      "art": "filling"
+      "caption": "Filmed at Amity Gentle Dental.",
+      "url": "/videos/patient-story-1.mp4",
+      "art": "heart"
+    },
+    {
+      "id": "patient-story-2",
+      "title": "Patient story 2",
+      "label": "Patient testimonial",
+      "caption": "Filmed at Amity Gentle Dental.",
+      "url": "/videos/patient-story-2.mp4",
+      "art": "heart"
+    },
+    {
+      "id": "patient-story-3",
+      "title": "Patient story 3",
+      "label": "Patient testimonial",
+      "caption": "Filmed at Amity Gentle Dental.",
+      "url": "/videos/patient-story-3.mp4",
+      "art": "heart"
+    },
+    {
+      "id": "sleep-apnea-story",
+      "title": "Sleep apnea: a patient’s story",
+      "label": "Patient testimonial",
+      "caption": "Filmed at Amity Gentle Dental.",
+      "url": "/videos/sleep-apnea-story.mp4",
+      "art": "sleep"
     },
     {
       "id": "airway-testimonial",
@@ -42,14 +66,6 @@
       "caption": "With the help of oral appliances, patients can experience better breathing, a better complexion, and better health.",
       "url": "https://www.youtube.com/watch?v=zGcy6ud1Ppg",
       "art": "airway"
-    },
-    {
-      "id": "implant-testimonial",
-      "title": "Root canals and an implant",
-      "label": "Patient testimonial",
-      "caption": "A patient with two bad root canals who needed an implant.",
-      "url": "https://www.youtube.com/watch?v=X9QacQwNlTA",
-      "art": "implant"
     },
     {
       "id": "smoking-tooth",
@@ -92,14 +108,6 @@
       "art": "laser"
     },
     {
-      "id": "smart",
-      "title": "Safe mercury filling removal",
-      "label": "Treatment video",
-      "caption": "From the International Academy of Oral Medicine and Toxicology (IAOMT).",
-      "url": "https://www.youtube.com/watch?v=NFjQtf5eWkc",
-      "art": "filling"
-    },
-    {
       "id": "crowns",
       "title": "Dental crowns",
       "label": "Treatment video",
@@ -138,14 +146,6 @@
       "caption": "From Ormco, maker of the Damon System.",
       "url": "https://www.youtube.com/watch?v=s__fZOt3zMY",
       "art": "braces"
-    },
-    {
-      "id": "oral-appliance",
-      "title": "Oral appliances for sleep apnea",
-      "label": "Treatment video",
-      "caption": "From the American Academy of Dental Sleep Medicine.",
-      "url": "https://www.youtube.com/watch?v=jP5IxFzIMzU",
-      "art": "airway"
     },
     {
       "id": "solea-sleep",

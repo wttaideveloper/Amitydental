@@ -2,20 +2,116 @@
   "data": [
     {
       "id": 1,
+      "quote": "Dr. Clark is king of gentle biological dentistry! … The time involved was brief and virtually pain free. … Dr. Clark and his staff exemplify their nature and nurture of care within the clinic’s name: Amity Gentle Dental. I highly recommend their services!",
+      "author": "Julia C.",
+      "context": "Patient"
+    },
+    {
+      "id": 2,
+      "quote": "This was my very first experience with laser where I didn’t have to have a shot in my gum to deaden it!! Such a wonderful experience!!! GOD BLESS YOU ALL!!!",
+      "author": "Terry M.",
+      "context": "Patient"
+    },
+    {
+      "id": 3,
+      "quote": "Dr. Clark and all the staff at Amity Gentle Dental demonstrate professionalism, care, and courtesy. They offer state of the art holistic dental services. Their facility is newly remodeled utilizing the most up to date equipment and techniques found anywhere in the country.",
+      "author": "Bruce T.",
+      "context": "Patient"
+    },
+    {
+      "id": 4,
+      "quote": "Everyone in the office was sweet, kind, and gentle! They were honest and you could really tell they cared! It is probably the first time I’ve personally been to a dentist where I wasn’t completely embarrassed. You could really tell they cared and took the time to explain things. I am grateful.",
+      "author": "Lenzie H.",
+      "context": "Patient"
+    },
+    {
+      "id": 5,
+      "quote": "My experience at Amity Gentle Dental is quite different than any other dentist I’ve been to in the past. The shots did not hurt and I did not have the lasting effects of being numb all the way up to my eyebrow for the rest of the evening. I also did not have any tenderness or soreness in or around the area where I had two fillings. Overall, it was a very positive experience with a positive outcome!",
+      "author": "Lisa B.",
+      "context": "Patient"
+    },
+    {
+      "id": 6,
+      "quote": "They are very kind, thoughtful, considerate, professional, compassionate, thorough and use the best numbing properties along with natural and health boosting methods. They met our needs, squeezing us in their already busy schedule. They are the best.",
+      "author": "Susan M.",
+      "context": "Patient"
+    },
+    {
+      "id": 7,
       "quote": "Best dentist ever! Kind, knowledgeable people, they explained everything in depth",
       "author": "Salena Fortner",
       "context": "Patient"
     },
     {
-      "id": 2,
+      "id": 8,
       "quote": "Great people! Great work. Been a patient for 5 years now.",
       "author": "Maryann Page",
       "context": "Patient"
     },
     {
-      "id": 3,
+      "id": 9,
       "quote": "Such a Christian staff and atmosphere The bedside and caring treatment is the best ever. Dr Clark and staff stayed after hours to meet my needs. Wouldn't think of another Dentist. Several miles to drive but it's worth it.",
       "author": "Wathenia McCauley",
+      "context": "Patient"
+    },
+    {
+      "id": 10,
+      "quote": "We took our children and all of us had a good time. That NEVER happens at a dentist. Highly recommend this place!",
+      "author": "Anonymous",
+      "context": "Patient"
+    },
+    {
+      "id": 11,
+      "quote": "Personnel very friendly and caring, very helpful in squeezing me in, very skillful, knowledgeable in and practices natural procedures.",
+      "author": "Anonymous",
+      "context": "Patient"
+    },
+    {
+      "id": 12,
+      "quote": "Very kind and supportive. Everyone we interacted with was professional and pleasant. I have only good things to say about this place!! I highly recommend this place for adults and children.",
+      "author": "Shanna A.",
+      "context": "Patient"
+    },
+    {
+      "id": 13,
+      "quote": "Amazing! The entire staff is friendly and go out of their way to accommodate. Dr Clark is best dentist ever!!",
+      "author": "Anonymous",
+      "context": "Patient"
+    },
+    {
+      "id": 14,
+      "quote": "I’ve never enjoyed going to the dentist until now",
+      "author": "Alan A.",
+      "context": "Patient"
+    },
+    {
+      "id": 15,
+      "quote": "Great people friendly and experienced. Their name says it all: Amity (GENTLE) Dental.",
+      "author": "Robert J.",
+      "context": "Patient"
+    },
+    {
+      "id": 16,
+      "quote": "Caring and professional. All staff friendly and competent",
+      "author": "Cynthia R.",
+      "context": "Patient"
+    },
+    {
+      "id": 17,
+      "quote": "Gentle, kind and professional!! Great staff!!",
+      "author": "Victoria S.",
+      "context": "Patient"
+    },
+    {
+      "id": 18,
+      "quote": "Courteous and professional.",
+      "author": "Kyle D.",
+      "context": "Patient"
+    },
+    {
+      "id": 19,
+      "quote": "Excellent all-around!",
+      "author": "Elroy",
       "context": "Patient"
     }
   ],

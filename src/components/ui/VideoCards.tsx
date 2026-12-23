@@ -17,7 +17,7 @@ function Player({ video }: { video: SiteVideo }) {
       allowFullScreen
     />
   ) : (
-    <video src={video.url} className={className} controls autoPlay playsInline />
+    <video src={video.url} className="mx-auto max-h-[78vh] max-w-full rounded-3xl bg-black" controls autoPlay playsInline />
   )
 }
 

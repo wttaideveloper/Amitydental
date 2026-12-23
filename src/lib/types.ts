@@ -121,6 +121,8 @@ export interface ServicePage {
   title: string
   icon: string
   summary: string
+  /** Browser-tab and search-result title */
+  seoTitle: string
   intro?: string
   image: string
   imageAlt: string

@@ -23,7 +23,7 @@ export function ServiceDetailPage() {
   return (
     <>
       <SEOHead
-        title={`${service.title} | Amity Gentle Dental`}
+        title={`${service.seoTitle} | Amity Gentle Dental, Amity, AR`}
         description={service.summary}
         path={`/services/${service.slug}`}
       />

@@ -11,6 +11,7 @@ export type TreatmentArtKind =
   | 'crown'
   | 'extraction'
   | 'braces'
+  | 'heart'
 
 const LIME = '#a3e27a'
 
@@ -119,6 +120,13 @@ function Art({ kind }: { kind: TreatmentArtKind }) {
           <path d="M8 34Q50 42 92 34" stroke={LIME} />
           <rect x="17" y="30" width="10" height="9" rx="2" fill={LIME} stroke="none" />
           <rect x="65" y="31" width="10" height="9" rx="2" fill={LIME} stroke="none" />
+        </>
+      )
+    case 'heart':
+      return (
+        <>
+          <Tooth />
+          <path d="M50 54C40 47 36 42 36 37C36 30 46 29 50 36C54 29 64 30 64 37C64 42 60 47 50 54Z" fill={LIME} stroke="none" />
         </>
       )
     case 'airway':

@@ -12,6 +12,9 @@ function u(photoPath: string, w: number, h?: number) {
 /** Local assets (Vite serves from /public) */
 export const local = {
   drClark: '/images/dr-clark.jpg',
+  drClarkPortrait: '/images/dr-clark-portrait.jpg',
+  drCoxPortrait: '/images/dr-cox-portrait.jpg',
+  teamPhoto: '/images/team-photo.jpg',
   /** Exterior building + monument sign (provided photo) */
   officeBuildingHero: '/images/office-building-hero.png',
   /** Reception area (provided interior photo) */
@@ -54,7 +57,11 @@ export const images = {
 
   homePersonalMessage: local.drClark,
 
-  drPortrait: local.drClarkOfficeSignage,
+  drPortrait: local.drClarkPortrait,
+
+  drCoxPortrait: local.drCoxPortrait,
+
+  teamPhoto: local.teamPhoto,
 
   featuredMercury: local.featMercuryAmalgam,
 

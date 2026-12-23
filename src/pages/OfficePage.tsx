@@ -14,7 +14,7 @@ export function OfficePage() {
     <>
       <SEOHead
         title="Our Office | Amity Gentle Dental"
-        description="See inside Amity Gentle Dental at 439 E Thompson St, Amity, AR, and get directions."
+        description="See inside our biological dental office at 439 E Thompson St, Amity, AR, and get directions."
         path="/office"
       />
       <PageHeader

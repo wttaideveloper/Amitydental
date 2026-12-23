@@ -14,7 +14,7 @@ export function ServicesPage() {
 
   return (
     <>
-      <SEOHead title={`${d.title} | Amity Gentle Dental`} description={d.intro} path="/services" />
+      <SEOHead title="Biological Dental Services in Amity, AR | Amity Gentle Dental" description={d.intro} path="/services" />
       <PageHeader
         title={d.title}
         intro={d.intro}
