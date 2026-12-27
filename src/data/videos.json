@@ -60,11 +60,11 @@
       "art": "sleep"
     },
     {
-      "id": "airway-testimonial",
-      "title": "Airway treatment",
+      "id": "airway-story",
+      "title": "Airway treatment: a patient’s story",
       "label": "Patient testimonial",
-      "caption": "With the help of oral appliances, patients can experience better breathing, a better complexion, and better health.",
-      "url": "https://www.youtube.com/watch?v=zGcy6ud1Ppg",
+      "caption": "Filmed at Amity Gentle Dental.",
+      "url": "/videos/airway-story.mp4",
       "art": "airway"
     },
     {
@@ -133,10 +133,10 @@
     },
     {
       "id": "myobrace",
-      "title": "Myobrace for children",
+      "title": "About the makers of Myobrace",
       "label": "Treatment video",
-      "caption": "From Myobrace, maker of the appliances.",
-      "url": "https://www.youtube.com/watch?v=jkivJ0daJ1I",
+      "caption": "From Myofunctional Research Co. (MRC), maker of Myobrace.",
+      "url": "https://vimeo.com/437772543",
       "art": "braces"
     },
     {
