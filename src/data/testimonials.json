@@ -1,6 +1,24 @@
 {
   "data": [
     {
+      "id": 20,
+      "quote": "Best experience ever! They did an amazing job with my son, saved a tooth that his ped dentist was trying to do a root canal on!! Excellent service & great pricing even being out of network. I’d pay out of pocket if I had to, to use Dr. Clark and his team. SO thankful we have his office here in Arkansas.",
+      "author": "Sarah Munoz",
+      "context": "Google review"
+    },
+    {
+      "id": 21,
+      "quote": "Dr Clark is a great dentist & his dental assistant is the sweetest lady. Everyone is very professional & nice. Worth the 2 hour drive! And he is one of the only SMART dentists in Arkansas which is the healthiest way to get your metal fillings replaced. This is THE place to go for filling replacements.",
+      "author": "Mandie Sherrod",
+      "context": "Google review"
+    },
+    {
+      "id": 22,
+      "quote": "Highly recommend! Dr. Clark is a life saver. I was ready to have a tooth pulled after seeing another dentist, who was unable to fix my issues. I drove almost two hours to see him; he had me fixed up in just one visit. It has been months since I saw him, and my tooth still feels good as new. All the pain is gone! Thank God for Dr. Clark and all he does!",
+      "author": "Samira VanHorn",
+      "context": "Google review"
+    },
+    {
       "id": 1,
       "quote": "Dr. Clark is king of gentle biological dentistry! … The time involved was brief and virtually pain free. … Dr. Clark and his staff exemplify their nature and nurture of care within the clinic’s name: Amity Gentle Dental. I highly recommend their services!",
       "author": "Julia C.",

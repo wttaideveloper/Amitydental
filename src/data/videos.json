@@ -14,6 +14,7 @@
   "treatmentTitle": "Treatment videos",
   "treatmentIntro": "Short videos about the treatments we offer, from our own patients, dental associations, and the companies that make the equipment.",
   "treatmentVideos": [
+    "patient-story-3",
     "xrays",
     "gum-screening",
     "scaling",
@@ -29,23 +30,23 @@
   "items": [
     {
       "id": "patient-story-1",
-      "title": "Patient story 1",
+      "title": "Benefits of removing teeth with root canals",
       "label": "Patient testimonial",
       "caption": "Filmed at Amity Gentle Dental.",
       "url": "/videos/patient-story-1.mp4",
-      "art": "heart"
+      "art": "extraction"
     },
     {
       "id": "patient-story-2",
-      "title": "Patient story 2",
+      "title": "Mercury fillings removed safely",
       "label": "Patient testimonial",
       "caption": "Filmed at Amity Gentle Dental.",
       "url": "/videos/patient-story-2.mp4",
-      "art": "heart"
+      "art": "filling"
     },
     {
       "id": "patient-story-3",
-      "title": "Patient story 3",
+      "title": "Best dental experience of a patient’s whole life",
       "label": "Patient testimonial",
       "caption": "Filmed at Amity Gentle Dental.",
       "url": "/videos/patient-story-3.mp4",
@@ -133,10 +134,10 @@
     },
     {
       "id": "myobrace",
-      "title": "About the makers of Myobrace",
+      "title": "Myobrace: straight teeth the natural way",
       "label": "Treatment video",
-      "caption": "From Myofunctional Research Co. (MRC), maker of Myobrace.",
-      "url": "https://vimeo.com/437772543",
+      "caption": "From Myobrace, maker of the appliances.",
+      "url": "https://www.youtube.com/watch?v=Hab8tSOzmhg",
       "art": "braces"
     },
     {

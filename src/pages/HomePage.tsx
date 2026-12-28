@@ -24,17 +24,12 @@ import {
 } from '../data'
 import { images, officePhoto } from '../lib/images'
 
-/** Number of US states patients come from. The practice will send it; until then the fifth fact shows only in the local preview, never on the live site. */
-const patientStates = ''
-
 const facts = [
   { value: '1977', label: 'Serving our community since' },
   { value: '1985', label: 'No amalgam fillings placed since' },
   { value: '70%', label: 'Of restorations done with no discomfort or numbness in the face' },
   { value: '2', label: 'Languages spoken: English and Spanish' },
-  ...(patientStates || import.meta.env.DEV
-    ? [{ value: patientStates || '__', label: 'States our patients come from, plus several countries' }]
-    : []),
+  { value: '49', label: 'States our patients have come from, plus Canada and Mexico' },
 ]
 
 const reviewStyles = ['bg-brand-600 text-white', 'bg-white text-slate-800', 'bg-lime-400 text-brand-950']
@@ -107,7 +102,10 @@ function Reviews() {
           <figure key={t.id} className={`mb-5 break-inside-avoid rounded-[2rem] p-8 ${reviewStyles[i % reviewStyles.length]}`}>
             <Star className="h-7 w-7 fill-current" aria-hidden />
             <blockquote className="mt-5 text-lg font-medium leading-relaxed">“{t.quote}”</blockquote>
-            <figcaption className="mt-6 font-bold">{t.author}</figcaption>
+            <figcaption className="mt-6 font-bold">
+              {t.author}
+              {t.context === 'Google review' ? <span className="block text-sm font-medium">Google review</span> : null}
+            </figcaption>
           </figure>
         ))}
       </div>
@@ -130,7 +128,7 @@ export function HomePage() {
       <Hero />
 
       <Container className="pt-10">
-        <dl className={`grid grid-cols-2 gap-x-6 gap-y-10 ${facts.length > 4 ? 'lg:grid-cols-5' : 'lg:grid-cols-4'}`}>
+        <dl className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-5">
           {facts.map((f, i) => (
             <Reveal key={f.value} delay={i * 0.08} className="flex flex-col-reverse justify-end">
               <dt className="mt-2 max-w-[13rem] text-sm font-medium leading-snug text-slate-600">{f.label}</dt>
