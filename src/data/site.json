@@ -13,7 +13,7 @@
     "zip": "71921"
   },
   "phone": "(870) 342-5265",
-  "email": "care@amitygentledental.com",
+  "email": "office@biodentist.net",
   "hours": [
     {
       "day": "Monday – Thursday",
@@ -21,7 +21,7 @@
     },
     {
       "day": "Friday",
-      "hours": "8:00 AM – 4:00 PM"
+      "hours": "8:00 AM – 12:00 PM"
     },
     {
       "day": "Saturday – Sunday",
@@ -29,8 +29,7 @@
     }
   ],
   "credit": {
-    "copyrightYear": 2026,
-    "designer": "Oakmont Media Group"
+    "copyrightYear": 2026
   },
   "seo": {
     "title": "Biological Dentist in Amity, AR | Amity Gentle Dental",

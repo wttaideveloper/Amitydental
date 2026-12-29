@@ -23,7 +23,6 @@ export interface SiteInfo {
   email: string
   credit?: {
     copyrightYear: number
-    designer: string
   }
   hours: { day: string; hours: string }[]
   seo: SeoMeta

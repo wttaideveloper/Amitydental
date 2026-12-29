@@ -13,7 +13,6 @@ const footerExplore = [
 
 export function Footer() {
   const year = siteData.credit?.copyrightYear ?? new Date().getFullYear()
-  const designer = siteData.credit?.designer ?? ''
 
   return (
     <footer className="text-white">
@@ -87,7 +86,6 @@ export function Footer() {
         <Container>
           <p className="text-sm text-slate-200">
             Copyright © {year} {siteData.name}
-            {designer ? ` | Designed & Developed by ${designer}` : ''}
           </p>
           <p className="mt-4 text-sm">
             <Link className="font-medium text-slate-300 underline-offset-2 hover:text-white hover:underline" to="/sitemap">
